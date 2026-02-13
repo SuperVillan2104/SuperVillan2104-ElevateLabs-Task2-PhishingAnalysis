@@ -1,0 +1,33 @@
+Delivered-To: victim@example.com
+Received: by 2002:a05:6a10:23:: with SMTP id t35csp123456pxb;
+        Fri, 13 Feb 2026 09:15:00 -0700 (PDT)
+X-Google-Smtp-Source: ABdhPJz...
+Received: from mail.paypal-secure-server.com (mail.bad-actor-site.ru. [192.168.1.55])
+        by mx.google.com with ESMTPS id x123456789abc.1.2026.02.13.09.15.00
+        for <victim@example.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 13 Feb 2026 09:15:00 -0700 (PDT)
+Authentication-Results: mx.google.com;
+       dkim=fail header.i=@paypal-support.com;
+       spf=softfail (google.com: domain of transitionng@bad-actor-site.ru does not designate 192.168.1.55 as permitted sender) smtp.mailfrom=transitionng@bad-actor-site.ru
+From: "PayPal Security Team" <support@paypal-secure.com>
+To: <victim@example.com>
+Subject: URGENT: Unauthorized Login Attempt Detected (Case ID: #9921)
+Date: Fri, 13 Feb 2026 09:14:55 -0700
+Message-ID: <0000000000000@bad-actor-site.ru>
+Reply-To: <admin@phishing-link.net>
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Valued Customer,
+
+We noticed a login to your PayPal account from an unrecognized device in Moscow, Russia.
+
+If this was not you, please verify your identity immediately to prevent permanent account suspension.
+
+CLICK BELOW TO SECURE YOUR ACCOUNT:
+http://paypal-login-secure-verify.com.bad-site.ru/login.php
+
+Failure to act within 24 hours will result in account deletion.
+
+Sincerely,
+PayPal Security Team
